@@ -1,37 +1,72 @@
-### `enzo_sa.sh`
+<div align="center">
 
-```bash
-$ whoami
-enzo-sa  # Data Engineer @ Prefeitura do Rio
+# Enzo Sá
+`Data Engineer @ Prefeitura do Rio` · [`sansa.enzostana.space`](https://sansa.enzostana.space)
 
-$ cat stack.env
-DATA_ENG="Python, SQL, dbt, Prefect, uv, Jinja"
-DATA_LAKE="BigQuery, PostgreSQL, Redis, Cloud Storage"
-CLOUD_INFRA="GCP, Docker, Docker Swarm, Linux, GitHub Actions"
-QUALITY_OBS="Pytest, SQLFluff, Ruff, pip-audit, Gitleaks"
-AI_TOOLING="YOLO, Local LLMs"
+Building resilient data lakehouses, automated analytics pipelines, and cloud telemetry.
 
-$ ping -c 1 sansa.enzostana.space
-64 bytes from sansa.enzostana.space: icmp_seq=1 ttl=64 time=0.038 ms
-```
+<p align="center">
+  <a href="https://sansa.enzostana.space"><img src="https://img.shields.io/badge/sansa.enzostana.space-090d16?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/enzosa/"><img src="https://img.shields.io/badge/LinkedIn-090d16?style=for-the-badge&logo=linkedin&logoColor=c084fc" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/enzostana/"><img src="https://img.shields.io/badge/Instagram-090d16?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" /></a>
+  <a href="mailto:enzostana@proton.me"><img src="https://img.shields.io/badge/ProtonMail-090d16?style=for-the-badge&logo=protonmail&logoColor=34d399" alt="Email" /></a>
+</p>
 
-> Building resilient data platforms, automated pipelines and analytics infrastructure.
+</div>
 
-<p>
-  <a href="https://sansa.enzostana.space"><img src="https://img.shields.io/badge/sansa.enzostana.space-09090b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/enzosa/"><img src="https://img.shields.io/badge/LinkedIn-09090b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:enzostana@proton.me"><img src="https://img.shields.io/badge/ProtonMail-09090b?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
+---
+
+<p><b>🔭 DATA LAKE TELEMETRY</b><br /><sub>ecosystem &amp; repository star map</sub></p>
+
+<p align="center">
+  <a href="https://github.com/enzostana?tab=repositories">
+    <img src="./galaxy.svg" width="100%" alt="Enzo Sá Data Lake Telemetry Star Map" />
+  </a>
 </p>
 
 ---
 
-```
-┌── Core & Data Pipeline ──┐   ┌── Lake & Storage ────────┐
-│ Python · SQL · dbt       │   │ BigQuery · PostgreSQL    │
-│ Prefect · Pandas · uv    │   │ Redis · Cloud Storage    │
-└──────────────────────────┘   └──────────────────────────┘
-┌── Cloud & DevOps ────────┐   ┌── Quality & Security ────┐
-│ GCP · Docker · Linux     │   │ Pytest · Ruff · SQLFluff │
-│ Swarm · GitHub Actions   │   │ Gitleaks · pip-audit     │
-└──────────────────────────┘   └──────────────────────────┘
-```
+<p><b>⚡ ENGINE TELEMETRY &amp; METRICS</b><br /><sub>live developer telemetry powered by cool-readme</sub></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/summary.svg" width="420" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/languages.svg" width="420" alt="Languages" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/streaks.svg" width="420" alt="Streaks" />
+  <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/weekly.svg" width="420" alt="Weekly Rhythm" />
+</p>
+
+---
+
+<p><b>🧭 ARCHITECTURAL STACK &amp; CAPABILITIES</b><br /><sub>tap to expand layers</sub></p>
+
+<details open>
+  <summary>🛠️ <strong>Data Engineering &amp; Platform</strong></summary>
+  <br />
+
+| Layer | Technologies &amp; Tooling |
+| :--- | :--- |
+| **Core &amp; Pipelines** | Python, SQL, dbt, Prefect, Pandas, uv, Jinja |
+| **Lakehouse &amp; Storage** | BigQuery, PostgreSQL, Redis, Google Cloud Storage |
+| **Cloud &amp; DevOps** | Google Cloud Platform (GCP), Docker, Docker Swarm, Linux, Git, GitHub Actions, Nginx, Zabbix |
+| **Quality &amp; Security** | Pytest, Ruff, SQLFluff, Gitleaks, pip-audit |
+| **Analytics &amp; AI** | Looker Studio, FastAPI, REST APIs, YOLO, Local LLMs |
+
+</details>
+
+<details>
+  <summary>✦ <strong>Key Ecosystem Projects</strong></summary>
+  <br />
+
+- 🌐 **[Sansa Space](https://sansa.enzostana.space):** Personal production hub, cloud telemetry & web services.
+- 🏛️ **[rj-smas pipelines](https://github.com/prefeitura-rio-smas/pipelines):** Enterprise lakehouse & automated health/social welfare pipelines for Prefeitura do Rio.
+- 🐙 **[Tino.IA](https://github.com/enzostana/tino-ai):** Automated personal financial assistant on WhatsApp (FastAPI, Evolution API, PostgreSQL, Docker).
+- 📊 **[Nodra](https://github.com/enzostana/nodra):** Observability telemetry & dashboard portal.
+</details>
+
+---
+
+<p align="center">
+  <sub>Configured with <a href="https://github.com/pedrocatalao/github-cool-readme">github-cool-readme</a> &amp; visual cosmic engine inspired by <a href="https://github.com/morgan-mordata">morgan-mordata</a></sub>
+</p>

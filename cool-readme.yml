@@ -1,0 +1,12 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: enzostana
+show: [summary, languages, streaks, weekly]
+
+count:
+  private: true
+  orgs: true
+
+look:
+  style: oled
+  color: cyan
+  background: 050c0d
