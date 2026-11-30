@@ -1,9 +1,9 @@
-<div align="center">
-
-# Enzo Sá
-`Data Engineer @ Prefeitura do Rio` · [`sansa.enzostana.space`](https://sansa.enzostana.space)
-
-Building resilient data lakehouses, automated analytics pipelines, and cloud telemetry.
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/mobile/header-mobile.svg">
+  <img src="./assets/header-desktop.svg" width="860" alt="Enzo Sá — Data Engineer at @Prefeitura do Rio. Python, SQL, dbt, BigQuery, Prefect, GCP e Docker.">
+</picture>
+</p>
 
 <p align="center">
   <a href="https://sansa.enzostana.space"><img src="https://img.shields.io/badge/sansa.enzostana.space-090d16?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Website" /></a>
@@ -11,8 +11,6 @@ Building resilient data lakehouses, automated analytics pipelines, and cloud tel
   <a href="https://www.instagram.com/enzostana/"><img src="https://img.shields.io/badge/Instagram-090d16?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" /></a>
   <a href="mailto:enzostana@proton.me"><img src="https://img.shields.io/badge/ProtonMail-090d16?style=for-the-badge&logo=protonmail&logoColor=34d399" alt="Email" /></a>
 </p>
-
-</div>
 
 ---
 
@@ -51,21 +49,16 @@ Building resilient data lakehouses, automated analytics pipelines, and cloud tel
 
 ---
 
-<p><b>🧭 ARCHITECTURAL STACK &amp; CAPABILITIES</b><br /><sub>tap to expand layers</sub></p>
+<p><b>🛠️ TECNOLOGIAS &amp; STACK</b><br /><sub>linguagens, pipelines, cloud e qualidade</sub></p>
 
-<details open>
-  <summary>🛠️ <strong>Data Engineering &amp; Platform</strong></summary>
-  <br />
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/mobile/tech-mobile.svg">
+  <img src="./assets/tech-desktop.svg" width="860" alt="Tecnologias: Linguagens, Eng. de Dados, Banco de Dados, Cloud, DevOps & Infra, Backend, Qualidade, Analytics, IA & MLOps">
+</picture>
+</p>
 
-| Layer | Technologies &amp; Tooling |
-| :--- | :--- |
-| **Core &amp; Pipelines** | Python, SQL, dbt, Prefect, Pandas, uv, Jinja |
-| **Lakehouse &amp; Storage** | BigQuery, PostgreSQL, Redis, Google Cloud Storage |
-| **Cloud &amp; DevOps** | Google Cloud Platform (GCP), Docker, Docker Swarm, Linux, Git, GitHub Actions, Nginx, Zabbix |
-| **Quality &amp; Security** | Pytest, Ruff, SQLFluff, Gitleaks, pip-audit |
-| **Analytics &amp; AI** | Looker Studio, FastAPI, REST APIs, YOLO, Local LLMs |
-
-</details>
+---
 
 <details>
   <summary>✦ <strong>Key Ecosystem Projects</strong></summary>

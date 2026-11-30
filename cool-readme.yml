@@ -8,5 +8,5 @@ count:
 
 look:
   style: oled
-  color: cyan
-  background: 050c0d
+  color: purple
+  background: 0c0710
