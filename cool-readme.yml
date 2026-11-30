@@ -3,8 +3,8 @@ user: enzostana
 show: [summary, languages, streaks, weekly]
 
 count:
-  private: true
-  orgs: true
+  private: false
+  orgs: false
 
 look:
   style: oled
