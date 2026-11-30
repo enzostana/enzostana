@@ -1,14 +1,14 @@
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-0-28b3de26.svg">
-  <img src="./.github/assets/readme-aura-component-0-bad563e3.svg" width="860" alt="Enzo Sá — Data Engineer at @Prefeitura do Rio. Python, SQL, dbt e GCP.">
+  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-0-3b082731.svg">
+  <img src="./.github/assets/readme-aura-component-0-035add2d.svg" width="860" alt="Enzo Sá — Data Engineer at @Prefeitura do Rio. Python, SQL, dbt e GCP.">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-1-7fe5155e.svg">
-  <img src="./.github/assets/readme-aura-component-1-999f7068.svg" width="860" alt="Estatísticas do GitHub: repositórios públicos, estrelas recebidas e commits no histórico dos repositórios.">
+  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-1-f6cdd192.svg">
+  <img src="./.github/assets/readme-aura-component-1-0d3dcaa3.svg" width="860" alt="Estatísticas do GitHub: repositórios públicos, estrelas recebidas e commits no histórico dos repositórios.">
 </picture>
 </p>
 
