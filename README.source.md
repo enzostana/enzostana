@@ -111,8 +111,8 @@
    <div style={{ display:'flex', fontSize:15, color:'rgba(180,165,255,0.8)', fontWeight:400, letterSpacing:'0.3px' }}>
      Data Engineer at @Prefeitura do Rio
    </div>
-   <div style={{ display:'flex', gap:8, marginTop:6 }}>
-     {['Python', 'SQL', 'dbt', 'GCP'].map(function(tag) {
+   <div style={{ display:'flex', flexWrap:'wrap', gap:8, rowGap:6, marginTop:6 }}>
+     {['Python', 'SQL', 'dbt', 'BigQuery', 'Prefect', 'GCP', 'Docker'].map(function(tag) {
        return (
          <div key={tag} style={{
            display:'flex', padding:'4px 12px', borderRadius:20,
@@ -234,13 +234,18 @@
 })()
 ```
 
-```aura width=860 height=210
+```aura width=860 height=390
 (function() {
- var topLangs = github.languages.slice(0, 6).map(function(l) { return l.name; });
  var categories = [
    { title: 'Linguagens', color: '#a78bfa', items: ['Python', 'SQL'] },
-   { title: 'Ferramentas', color: '#60a5fa', items: ['dbt', 'Git', 'Linux', 'GCP'] },
-    { title: 'Estudando', color: '#22d3ee', items: ['Docker', 'Self Hosted'] },
+   { title: 'Eng. de Dados', color: '#818cf8', items: ['dbt', 'Prefect', 'Pandas', 'Recce', 'Jinja'] },
+   { title: 'Banco de Dados', color: '#60a5fa', items: ['BigQuery', 'PostgreSQL', 'Redis'] },
+   { title: 'Cloud', color: '#38bdf8', items: ['GCP', 'Cloud Storage', 'Cloud Scheduler'] },
+   { title: 'DevOps & Infra', color: '#22d3ee', items: ['Docker', 'Docker Swarm', 'Linux', 'Git', 'GitHub Actions', 'Nginx', 'Zabbix'] },
+   { title: 'Backend', color: '#2dd4bf', items: ['FastAPI', 'REST APIs'] },
+   { title: 'Qualidade', color: '#34d399', items: ['Pytest', 'Ruff', 'SQLFluff', 'Gitleaks', 'pip-audit', 'uv'] },
+   { title: 'Analytics', color: '#f59e0b', items: ['Looker Studio'] },
+   { title: 'IA & MLOps', color: '#f472b6', items: ['YOLO', 'Local LLMs'] },
  ];
 
  return (
@@ -248,7 +253,7 @@
      width: '100%', height: '100%',
      background: '#08080c',
      display: 'flex', flexDirection: 'column',
-     fontFamily: 'Inter', padding: '18px 32px', gap: 14,
+     fontFamily: 'Inter', padding: '20px 32px', gap: 14,
      borderRadius: 16, border: '1px solid rgba(110,80,220,0.18)',
      position: 'relative', overflow: 'hidden',
    }}>
@@ -289,7 +294,7 @@
        `}
      </style>
 
-     <svg width="860" height="210" style={{ position: 'absolute', top: 0, left: 0 }}>
+     <svg width="860" height="390" style={{ position: 'absolute', top: 0, left: 0 }}>
        <defs>
          <radialGradient id="g1" cx="50%" cy="50%" r="50%">
            <stop offset="0%" stopColor="rgba(115,20,215,0.68)" />
@@ -319,25 +324,25 @@
            <stop offset="70%" stopColor="rgba(60,80,255,0)" />
          </radialGradient>
        </defs>
-       <ellipse id="glow-1" cx="170" cy="168" rx="260" ry="170" fill="url(#g1)" />
-       <ellipse id="glow-2" cx="320" cy="178" rx="220" ry="140" fill="url(#g2)" />
-       <ellipse id="glow-3" cx="460" cy="178" rx="190" ry="130" fill="url(#g3)" />
-       <ellipse id="glow-4" cx="590" cy="188" rx="160" ry="110" fill="url(#g4)" />
-       <ellipse id="glow-5" cx="750" cy="188" rx="140" ry="100" fill="url(#g5)" />
-       <ellipse id="glow-6" cx="420" cy="138" rx="100" ry="80" fill="url(#g6)" />
+       <ellipse id="glow-1" cx="170" cy="355" rx="260" ry="185" fill="url(#g1)" />
+       <ellipse id="glow-2" cx="320" cy="365" rx="220" ry="155" fill="url(#g2)" />
+       <ellipse id="glow-3" cx="460" cy="365" rx="190" ry="145" fill="url(#g3)" />
+       <ellipse id="glow-4" cx="590" cy="375" rx="160" ry="125" fill="url(#g4)" />
+       <ellipse id="glow-5" cx="750" cy="375" rx="140" ry="115" fill="url(#g5)" />
+       <ellipse id="glow-6" cx="420" cy="220" rx="180" ry="120" fill="url(#g6)" />
      </svg>
 
      <div style={{ display:'flex', fontSize:10, fontWeight:700, color:'rgba(155,140,210,0.5)', letterSpacing:'3px' }}>
        TECNOLOGIAS
      </div>
-     <div style={{ display:'flex', flexDirection:'column', gap:14 }}>
+     <div style={{ display:'flex', flexDirection:'column', gap:12 }}>
        {categories.map(function(cat) {
          return (
            <div key={cat.title} style={{ display:'flex', alignItems:'center', gap:16 }}>
-             <div style={{ display:'flex', fontSize:10, fontWeight:700, color:cat.color, letterSpacing:'1px', width:90 }}>
+             <div style={{ display:'flex', fontSize:10, fontWeight:700, color:cat.color, letterSpacing:'1px', width:132, flexShrink:0 }}>
                {cat.title.toUpperCase()}
              </div>
-             <div style={{ display:'flex', flexWrap:'wrap', gap:7 }}>
+             <div style={{ display:'flex', flex:1, flexWrap:'wrap', gap:7 }}>
                {cat.items.map(function(item) {
                  return (
                    <div key={item} style={{

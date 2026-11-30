@@ -1,21 +1,21 @@
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-0-3b082731.svg">
-  <img src="./.github/assets/readme-aura-component-0-035add2d.svg" width="860" alt="Enzo Sá — Data Engineer at @Prefeitura do Rio. Python, SQL, dbt e GCP.">
+  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-0-903b1eb7.svg">
+  <img src="./.github/assets/readme-aura-component-0-19e5fadf.svg" width="860" alt="Enzo Sá — Data Engineer at @Prefeitura do Rio. Python, SQL, dbt, BigQuery, Prefect, GCP e Docker.">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-1-f6cdd192.svg">
-  <img src="./.github/assets/readme-aura-component-1-0d3dcaa3.svg" width="860" alt="Estatísticas do GitHub: repositórios públicos, estrelas recebidas e commits no histórico dos repositórios.">
+  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-1-6204e91e.svg">
+  <img src="./.github/assets/readme-aura-component-1-9fdaa6b0.svg" width="860" alt="Estatísticas do GitHub: repositórios públicos, estrelas recebidas e commits no histórico dos repositórios.">
 </picture>
 </p>
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-2-fd0e1f17.svg">
-  <img src="./.github/assets/readme-aura-component-2-05b244bb.svg" width="860" alt="Tecnologias: Python, SQL, dbt, Git, Linux e GCP. Estudando Docker e Self Hosted.">
+  <source media="(max-width: 600px)" srcset="./.github/assets/mobile/readme-aura-component-2-e11b3227.svg">
+  <img src="./.github/assets/readme-aura-component-2-d50064a3.svg" width="860" alt="Tecnologias — Linguagens: Python e SQL; Eng. de Dados: dbt, Prefect, Pandas, Recce e Jinja; Banco de Dados: BigQuery, PostgreSQL e Redis; Cloud: GCP, Cloud Storage e Cloud Scheduler; DevOps e Infra: Docker, Docker Swarm, Linux, Git, GitHub Actions, Nginx e Zabbix; Backend: FastAPI e REST APIs; Qualidade: Pytest, Ruff, SQLFluff, Gitleaks, pip-audit e uv; Analytics: Looker Studio; IA e MLOps: YOLO e Local LLMs.">
 </picture>
 </p>
 

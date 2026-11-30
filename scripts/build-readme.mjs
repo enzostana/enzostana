@@ -1,11 +1,16 @@
 import { spawnSync } from 'node:child_process';
-import { readFileSync, writeFileSync, unlinkSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, unlinkSync, readdirSync } from 'node:fs';
 
 if (!process.env.GITHUB_TOKEN) {
   throw new Error('GITHUB_TOKEN is required to generate real profile statistics.');
 }
 
 function render(source, output, assets) {
+  if (existsSync(assets)) {
+    for (const file of readdirSync(assets).filter(name => name.endsWith('.svg'))) {
+      unlinkSync(`${assets}/${file}`);
+    }
+  }
   const build = spawnSync('npx', [
     '--yes', 'readme-aura@1.0.20', 'build',
     '--source', source, '--output', output, '--assets', assets,
@@ -39,10 +44,14 @@ const mobile = blocks.map((block, index) => {
       .replace('fontSize:38', 'fontSize:28')
       .replace('fontSize:15', 'fontSize:14');
   } else if (index === 2) {
-    block = block.replaceAll('height=210', 'height=220').replaceAll('height="210"', 'height="220"')
-      .replace("padding: '18px 32px'", "padding: '20px 24px'")
-      .replaceAll('fontSize:10', 'fontSize:12').replaceAll('fontSize:12, fontWeight:600', 'fontSize:14, fontWeight:600')
-      .replace('gap:16', 'gap:12').replace('width:90', 'width:96');
+    block = block.replaceAll('height=390', 'height=634').replaceAll('height="390"', 'height="634"')
+      .replaceAll('cy="355"', 'cy="590"').replaceAll('cy="365"', 'cy="600"')
+      .replaceAll('cy="375"', 'cy="610"').replaceAll('cy="220"', 'cy="340"')
+      .replace("padding: '20px 32px'", "padding: '20px 24px'")
+      .replace("display:'flex', alignItems:'center', gap:16", "display:'flex', flexDirection:'column', alignItems:'flex-start', gap:6")
+      .replace('width:132, flexShrink:0', "width:'auto'")
+      .replace("display:'flex', flex:1, flexWrap:'wrap', gap:7", "display:'flex', flexWrap:'wrap', gap:6")
+      .replaceAll('fontSize:10', 'fontSize:11').replaceAll('fontSize:12, fontWeight:600', 'fontSize:13, fontWeight:600');
   }
   return block;
 }).join('\n\n');
@@ -51,9 +60,9 @@ try {
   render('.readme-mobile.source.md', '.readme-mobile.md', '.github/assets/mobile');
   const mobileImages = [...readFileSync('.readme-mobile.md', 'utf8').matchAll(/!\[[^\]]+\]\(([^ ]+) "[^"]+"\)/g)].map(match => match[1]);
   const descriptions = [
-    'Enzo Sá — Data Engineer at @Prefeitura do Rio. Python, SQL, dbt e GCP.',
+    'Enzo Sá — Data Engineer at @Prefeitura do Rio. Python, SQL, dbt, BigQuery, Prefect, GCP e Docker.',
     'Estatísticas do GitHub: repositórios públicos, estrelas recebidas e commits no histórico dos repositórios.',
-    'Tecnologias: Python, SQL, dbt, Git, Linux e GCP. Estudando Docker e Self Hosted.',
+    'Tecnologias — Linguagens: Python e SQL; Eng. de Dados: dbt, Prefect, Pandas, Recce e Jinja; Banco de Dados: BigQuery, PostgreSQL e Redis; Cloud: GCP, Cloud Storage e Cloud Scheduler; DevOps e Infra: Docker, Docker Swarm, Linux, Git, GitHub Actions, Nginx e Zabbix; Backend: FastAPI e REST APIs; Qualidade: Pytest, Ruff, SQLFluff, Gitleaks, pip-audit e uv; Analytics: Looker Studio; IA e MLOps: YOLO e Local LLMs.',
   ];
   let readme = readFileSync('README.md', 'utf8');
   let index = 0;
