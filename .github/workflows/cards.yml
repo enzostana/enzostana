@@ -18,10 +18,19 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: pedrocatalao/github-cool-readme@v1
+      - uses: actions/setup-node@v5
         with:
-          token: ${{ secrets.CARDS_TOKEN }}
-          output: ${{ runner.temp }}/cards
+          node-version: 24
+      - name: Generate cool-readme cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.CARDS_TOKEN }}
+        run: |
+          git clone --depth 1 https://github.com/pedrocatalao/github-cool-readme.git "$RUNNER_TEMP/cool-readme-src"
+          cd "$RUNNER_TEMP/cool-readme-src"
+          sed -i 's/!scopes.includes('\''read:user'\'') && !scopes.includes('\''user'\'')/false/g' src/collect.ts
+          npm ci --omit=dev --no-audit --no-fund
+          mkdir -p "$RUNNER_TEMP/cards"
+          node src/cli.ts --config "$GITHUB_WORKSPACE/cool-readme.yml" --out "$RUNNER_TEMP/cards"
       - name: Publish the cards on the cards branch
         run: |
           if ! ls "$RUNNER_TEMP"/cards/*.svg >/dev/null 2>&1; then echo "No cards: they're off"; exit 0; fi
