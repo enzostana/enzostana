@@ -29,12 +29,24 @@ Building resilient data lakehouses, automated analytics pipelines, and cloud tel
 <p><b>⚡ ENGINE TELEMETRY &amp; METRICS</b><br /><sub>live developer telemetry powered by cool-readme</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/summary.svg" width="420" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/languages.svg" width="420" alt="Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enzostana/enzostana/cards/summary-dark.svg">
+    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/summary-light.svg" width="410" alt="GitHub Stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enzostana/enzostana/cards/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/languages-light.svg" width="410" alt="Languages">
+  </picture>
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/streaks.svg" width="420" alt="Streaks" />
-  <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/weekly.svg" width="420" alt="Weekly Rhythm" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enzostana/enzostana/cards/streaks-dark.svg">
+    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/streaks-light.svg" width="410" alt="Streaks">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enzostana/enzostana/cards/weekly-dark.svg">
+    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/weekly-light.svg" width="410" alt="Weekly Rhythm">
+  </picture>
 </p>
 
 ---
