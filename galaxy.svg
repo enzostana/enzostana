@@ -223,13 +223,13 @@
       </circle>
       
       <!-- ✏️ EDIT: Top Left HUD -->
-      <text x="36" y="30" fill="#e2e8f0" font-weight="700">DATA LAKE TELEMETRY // ENZO-SA</text>
+      <text x="36" y="30" fill="#e2e8f0" font-weight="700">TELEMETRIA DE DADOS // ENZO-SA</text>
       
       <!-- ✏️ EDIT: Top Right HUD -->
-      <text x="876" y="30" text-anchor="end" fill="#a78bfa" font-weight="700">ECOSYSTEM: LIVE • PREFEITURA DO RIO</text>
+      <text x="876" y="30" text-anchor="end" fill="#a78bfa" font-weight="700">ECOSSISTEMA: ATIVO • PREFEITURA DO RIO</text>
 
       <!-- ✏️ EDIT: Bottom Left HUD -->
-      <text x="22" y="418" fill="#64748b">STACK: DBT • PREFECT • BIGQUERY • GCP • DOCKER • PYTEST</text>
+      <text x="22" y="418" fill="#64748b">STACK: PYTHON • DBT • PREFECT • BIGQUERY • GCP • DOCKER</text>
       
       <!-- ✏️ EDIT: Bottom Right HUD -->
       <text x="876" y="418" text-anchor="end" fill="#38bdf8">SANSA.ENZOSTANA.SPACE ↗</text>

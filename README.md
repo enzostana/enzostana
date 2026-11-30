@@ -1,77 +1,71 @@
 <p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/mobile/header-mobile.svg">
-  <img src="./assets/header-desktop.svg" width="860" alt="Enzo Sá — Data Engineer at @Prefeitura do Rio. Python, SQL, dbt, BigQuery, Prefect, GCP e Docker.">
+  <img src="./assets/header-desktop.svg" width="860" alt="Enzo Sá — Data Engineer at @Prefeitura do Rio">
 </picture>
 </p>
 
 <p align="center">
-  <a href="https://sansa.enzostana.space"><img src="https://img.shields.io/badge/sansa.enzostana.space-090d16?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/enzosa/"><img src="https://img.shields.io/badge/LinkedIn-090d16?style=for-the-badge&logo=linkedin&logoColor=c084fc" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/enzostana/"><img src="https://img.shields.io/badge/Instagram-090d16?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" /></a>
-  <a href="mailto:enzostana@proton.me"><img src="https://img.shields.io/badge/ProtonMail-090d16?style=for-the-badge&logo=protonmail&logoColor=34d399" alt="Email" /></a>
+  <a href="https://sansa.enzostana.space"><img alt="Website" src="./assets/btn-website.svg" width="130" height="44" /></a>
+  <a href="https://www.linkedin.com/in/enzosa/"><img alt="LinkedIn" src="./assets/btn-linkedin.svg" width="120" height="44" /></a>
+  <a href="https://www.instagram.com/enzostana/"><img alt="Instagram" src="./assets/btn-instagram.svg" width="138" height="44" /></a>
+  <a href="mailto:enzostana@proton.me"><img alt="E-mail" src="./assets/btn-email.svg" width="110" height="44" /></a>
 </p>
 
 ---
 
-<p><b>🔭 DATA LAKE TELEMETRY</b><br /><sub>ecosystem &amp; repository star map</sub></p>
-
 <p align="center">
   <a href="https://github.com/enzostana?tab=repositories">
-    <img src="./galaxy.svg" width="100%" alt="Enzo Sá Data Lake Telemetry Star Map" />
+    <img src="./galaxy.svg" width="100%" alt="Telemetria e Mapa de Repositórios - Enzo Sá" />
   </a>
 </p>
 
 ---
 
-<p><b>⚡ ENGINE TELEMETRY &amp; METRICS</b><br /><sub>live developer telemetry powered by cool-readme</sub></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enzostana/enzostana/cards/summary-dark.svg">
-    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/summary-light.svg" width="410" alt="GitHub Stats">
+    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/summary-light.svg" width="410" alt="Estatísticas do GitHub">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enzostana/enzostana/cards/languages-dark.svg">
-    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/languages-light.svg" width="410" alt="Languages">
+    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/languages-light.svg" width="410" alt="Linguagens mais utilizadas">
   </picture>
 </p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enzostana/enzostana/cards/streaks-dark.svg">
-    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/streaks-light.svg" width="410" alt="Streaks">
+    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/streaks-light.svg" width="410" alt="Sequência de Contribuições">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enzostana/enzostana/cards/weekly-dark.svg">
-    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/weekly-light.svg" width="410" alt="Weekly Rhythm">
+    <img src="https://raw.githubusercontent.com/enzostana/enzostana/cards/weekly-light.svg" width="410" alt="Ritmo Semanal">
   </picture>
 </p>
 
 ---
 
-<p><b>🛠️ TECNOLOGIAS &amp; STACK</b><br /><sub>linguagens, pipelines, cloud e qualidade</sub></p>
-
 <p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/mobile/tech-mobile.svg">
-  <img src="./assets/tech-desktop.svg" width="860" alt="Tecnologias: Linguagens, Eng. de Dados, Banco de Dados, Cloud, DevOps & Infra, Backend, Qualidade, Analytics, IA & MLOps">
+  <img src="./assets/tech-desktop.svg" width="860" alt="Tecnologias: Linguagens, Eng. de Dados, Lake & Cloud, DevOps & Infra, Qualidade & IA">
 </picture>
 </p>
 
 ---
 
 <details>
-  <summary>✦ <strong>Key Ecosystem Projects</strong></summary>
+  <summary>✦ <strong>Projetos em Destaque</strong></summary>
   <br />
 
-- 🌐 **[Sansa Space](https://sansa.enzostana.space):** Personal production hub, cloud telemetry & web services.
-- 🏛️ **[rj-smas pipelines](https://github.com/prefeitura-rio-smas/pipelines):** Enterprise lakehouse & automated health/social welfare pipelines for Prefeitura do Rio.
-- 🐙 **[Tino.IA](https://github.com/enzostana/tino-ai):** Automated personal financial assistant on WhatsApp (FastAPI, Evolution API, PostgreSQL, Docker).
-- 📊 **[Nodra](https://github.com/enzostana/nodra):** Observability telemetry & dashboard portal.
+- 🌐 **[Sansa Space](https://sansa.enzostana.space):** Portal pessoal, telemetria em nuvem e serviços web.
+- 🏛️ **[rj-smas pipelines](https://github.com/prefeitura-rio-smas/pipelines):** Lakehouse municipal e pipelines automatizadas de assistência social e saúde da Prefeitura do Rio.
+- 🐙 **[Tino.IA](https://github.com/enzostana/tino-ai):** Assistente financeiro pessoal automatizado via WhatsApp (FastAPI, Evolution API, PostgreSQL, Docker).
+- 📊 **[Nodra](https://github.com/enzostana/nodra):** Dashboard e portal de observabilidade.
 </details>
 
 ---
 
 <p align="center">
-  <sub>Configured with <a href="https://github.com/pedrocatalao/github-cool-readme">github-cool-readme</a> &amp; visual cosmic engine inspired by <a href="https://github.com/morgan-mordata">morgan-mordata</a></sub>
+  <sub>Visual inspirado em <a href="https://github.com/collectioneur/collectioneur">collectioneur</a> e <a href="https://github.com/morgan-mordata">morgan-mordata</a> · métricas com <a href="https://github.com/pedrocatalao/github-cool-readme">github-cool-readme</a></sub>
 </p>

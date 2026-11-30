@@ -28,6 +28,27 @@ jobs:
           git clone --depth 1 https://github.com/pedrocatalao/github-cool-readme.git "$RUNNER_TEMP/cool-readme-src"
           cd "$RUNNER_TEMP/cool-readme-src"
           sed -i 's/!scopes.includes('\''read:user'\'') && !scopes.includes('\''user'\'')/false/g' src/collect.ts
+          
+          # Slow down animation and synchronize slide timing: HOLD 7.0s, ENTER 1.0s (slower, unified pacing)
+          sed -i 's/export const HOLD = 3.6;/export const HOLD = 7.0;/g' src/display/slides.ts
+          sed -i 's/export const ENTER = 0.6;/export const ENTER = 1.0;/g' src/display/slides.ts
+          
+          # Portuguese translations for display cards
+          sed -i "s/'Commits'/'Commits'/g" src/cards/summary/data.ts
+          sed -i "s/'PRs created'/'PRs criados'/g" src/cards/summary/data.ts
+          sed -i "s/'PRs reviewed'/'PRs revisados'/g" src/cards/summary/data.ts
+          sed -i "s/'Issues'/'Issues'/g" src/cards/summary/data.ts
+          sed -i "s/'STARS EARNED'/'ESTRELAS'/g" src/cards/summary/display.ts
+          sed -i 's/`TOTAL ${fmt(s.total)}`/`TOTAL: ${fmt(s.total)}`/g' src/cards/summary/display.ts
+          
+          sed -i "s/'Current streak'/'Sequência atual'/g" src/cards/streaks/data.ts
+          sed -i "s/'Longest streak'/'Maior sequência'/g" src/cards/streaks/data.ts
+          sed -i "s/'Active days'/'Dias ativos'/g" src/cards/streaks/data.ts
+          sed -i "s/'Per active day'/'Por dia ativo'/g" src/cards/streaks/data.ts
+          sed -i "s/'Best day'/'Melhor dia'/g" src/cards/streaks/data.ts
+          sed -i "s/'Best month'/'Melhor mês'/g" src/cards/streaks/data.ts
+          sed -i "s/'day'/'dias'/g" src/cards/streaks/data.ts
+          
           npm ci --omit=dev --no-audit --no-fund
           mkdir -p "$RUNNER_TEMP/cards"
           node src/cli.ts --config "$GITHUB_WORKSPACE/cool-readme.yml" --out "$RUNNER_TEMP/cards"
